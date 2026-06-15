@@ -1,0 +1,6 @@
+node_modules/
+*.log
+# live config — holds your ngrok URL; copy from webhook-config.example.json
+webhook-config.json
+shim-deliveries.jsonl
+.env

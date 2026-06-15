@@ -1,0 +1,24 @@
+{
+  "name": "guarded-api-sample",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone sample: an OpenAI-SDK client + a deny/allow webhook guard for the Featherless guarded API.",
+  "scripts": {
+    "client": "tsx client.ts",
+    "client:single": "tsx client.ts single",
+    "client:tools": "tsx client.ts tools",
+    "webhook": "bash start-webhook.sh",
+    "webhook:server": "tsx webhook-server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "^4.28.0",
+    "openai": "^6.42.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
